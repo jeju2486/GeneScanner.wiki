@@ -41,6 +41,17 @@ The output Excel will contain at least:
   Matrix of isolate name - mutation type
 * `Summary Statistics`
 
+You can prepend a custom prefix to all outputs:
+
+```bash
+GeneScanner -a icaA_alignment.fa -t n -o ./result/ --job_id icaA_tutorial
+```
+
+Resulting files will be named like:
+
+* `./result/icaA_tutorial_n_mutation_analysis.xlsx`
+* `./result/icaA_tutorial_output.log` (run log)
+
 **TODO: screenshot of output excel file**
 
 ---
@@ -58,7 +69,7 @@ All mutation calls in `NucAnalysis` are then reported relative to that isolate.
 
 ---
 
-#### Reading frame (`--frame`)
+#### Change Reading Frame 
 
 For nucleotide analysis, GeneScanner groups sites into codons using the reading frame.
 
@@ -70,22 +81,7 @@ GeneScanner -a icaA_alignment.fa -t n --frame 3 -o ./result/
 
 ---
 
-#### Naming outputs with `--job_id`
-
-You can prepend a custom prefix to all outputs:
-
-```bash
-GeneScanner -a icaA_alignment.fa -t n -o ./result/ --job_id icaA_tutorial
-```
-
-Resulting files will be named like:
-
-* `./result/icaA_tutorial_n_mutation_analysis.xlsx`
-* `./result/icaA_tutorial_output.log` (run log)
-
----
-
-### 1.2 Protein analysis from a nucleotide alignment (`-t both`)
+### 1.2 Protein analysis from a nucleotide alignment
 
 Use this when you start with nucleotide FASTA but you also want protein-level interpretation.
 
@@ -127,7 +123,7 @@ All removed sequences and their QC metrics are logged in `<job_id>_output.log`. 
 
 ---
 
-### 1.4 Generating a VCF (`--vcf`)
+### 1.4 Generating a VCF
 
 If you are running nucleotide analysis (`-t n` or `-t both`), you can also generate a SNP VCF. This employs **snp-sites**.
 
