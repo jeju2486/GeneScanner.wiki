@@ -222,4 +222,5 @@ GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "NucAna
 ```
 
 The above command will generate an output like this
-<img width="1978" height="990" alt="image" src="https://github.com/user-attachments/assets/473c5c91-eb68-4177-8246-c9c75f1696d5" />
+<img width="1614" height="798" alt="image" src="https://github.com/user-attachments/assets/fe93ad0f-c349-4dfd-8cfb-38f526d92489" />
+
