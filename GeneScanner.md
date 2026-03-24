@@ -222,5 +222,5 @@ GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "Nucleo
 ```
 
 The above command will generate an output like this
-<img width="1000" height="500" alt="NucleotideAnalysis(carrier)_nucleotide_analysis" src="https://github.com/user-attachments/assets/16b4a886-e26d-472b-9e1b-82b17b1a15c3" />
+<img width="1000" height="497" alt="NucleotideAnalysis(carrier)_nucleotide_analysis" src="https://github.com/user-attachments/assets/16b4a886-e26d-472b-9e1b-82b17b1a15c3" />
 
