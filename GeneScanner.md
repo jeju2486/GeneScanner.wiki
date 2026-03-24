@@ -212,13 +212,13 @@ GeneScanner -a icaA_alignment.fa -t n --groups icaA_groups.csv --reference_csv g
 GeneScanner offers the default visualisation tool (`GeneScanner-viewer`). This will take the output Excel file from GeneScanner as input and the name of the worksheet within it containing the data for visualisation.
 
 ```bash 
-GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "NucAnalysis(carrier)"
+GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "NucleotideAnalysis(carrier)"
 ```
 
 To save the output PNG file, specify an output directory
 
 ```bash
-GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "NucAnalysis(carrier)" -o ./results/
+GeneScanner-viewer -i ./result/icaA_tutorial_n_mutation_analysis.xlsx -w "NucleotideAnalysis(carrier)" -o ./results/
 ```
 
 The above command will generate an output like this
